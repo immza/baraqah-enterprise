@@ -1,0 +1,37 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    @apply bg-ink-950 text-bone-100 font-body antialiased;
+  }
+  ::selection {
+    @apply bg-gold-500/30 text-bone-100;
+  }
+  :focus-visible {
+    outline: 2px solid #C9A227;
+    outline-offset: 3px;
+  }
+}
+
+@layer utilities {
+  .text-eyebrow {
+    @apply font-display uppercase tracking-[0.35em] text-xs text-gold-400;
+  }
+  .container-page {
+    @apply max-w-6xl mx-auto px-6 sm:px-8;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
+}
